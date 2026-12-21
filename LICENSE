@@ -1,0 +1,15 @@
+The texts come from the Internal Revenue Bulletin, published by the Internal Revenue Service on irs.gov:
+
+  each weekly issue's web page (https://www.irs.gov/irb/<YYYY-NN>_IRB) and, before 2004, its PDF
+  (https://www.irs.gov/pub/irs-irbs/irbYY-NN.pdf); retrieved 9 November 2026.
+
+The Internal Revenue Bulletin is a work of the United States Government and is not subject to copyright in the United
+States (17 U.S.C. § 105).
+
+Changes made by Lexifina: each item was split from its issue at its heading and written as one Markdown file, one
+paragraph or table row per line, committed on its date. Nothing was summarised or rewritten. The IRS does not endorse
+this repository.
+
+Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are
+dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
